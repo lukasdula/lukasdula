@@ -11,7 +11,6 @@
 
 <h1 style="margin-bottom: 0.3em;">Hi, I'm Lukas</h1>
 
-## Hi, I'm Lukas
 
 I work as an **ICT Operations Center Specialist (NOC)** at **České Radiokomunikace (ČRa)** in the Czech Republic, focusing on ICT operations and network monitoring. I have completed **CCNA I – Introduction to Networks** at Czech Technical University in Prague and continue expanding my hands-on skills through networking projects in GNS3.
 
