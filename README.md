@@ -12,11 +12,11 @@
 <h1 style="margin-bottom: 0.3em;">Hi, I'm Lukas</h1>
 
 
-I work as an **ICT Operations Center Specialist** at **Czech Radiocommunications** in the Czech Republic, focusing on ICT operations and network monitoring.
+As an **ICT Operations Center Specialist** at **Czech Radiocommunications** in the Czech Republic, I focus on ICT operations and network monitoring.
 
-I have completed **CCNA I – Introduction to Networks** at Czech Technical University in Prague and continue expanding my hands-on skills through networking projects in GNS3.
+After completing **CCNA I – Introduction to Networks** at Czech Technical University in Prague, I continue expanding my hands-on skills through networking projects in GNS3.
 
-I enjoy designing networks and understanding how routing, security, and monitoring work together in real-world scenarios.
+My main interest is designing networks and understanding how routing, security, and monitoring work together in real-world scenarios.
   
 ---
 
