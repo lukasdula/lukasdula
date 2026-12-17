@@ -11,14 +11,11 @@
 
 <h1 style="margin-bottom: 0.3em;">Hi, I'm Lukas</h1>
 
+## Hi, I'm Lukas
 
-
-I'm an aspiring **Network Engineer** from the Czech Republic.
-I have **completed CCNA I – Introduction to Networks** at Czech Technical University in Prague and I actively build networking projects in **GNS3**.
+I work as an **ICT Operations Center Specialist (NOC)** at **České Radiokomunikace (ČRa)** in the Czech Republic, focusing on ICT operations and network monitoring. I have completed **CCNA I – Introduction to Networks** at Czech Technical University in Prague and continue expanding my hands-on skills through networking projects in GNS3.
 
 I enjoy designing networks and understanding how routing, security, and monitoring work together in real-world scenarios.
-
-
   
 ---
 
